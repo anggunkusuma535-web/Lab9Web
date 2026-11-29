@@ -146,6 +146,27 @@ Lab9Web/
 │   │  ├─ halaman1.php
 │   │  ├─ halaman2.php
 │
+├── latihan4/
+│   ├─ assets
+│   │  ├─ style.css
+│   ├─ config
+│   │  ├─ database.php
+│   ├─ helpers
+│   │  ├─ functions.php
+│   ├─ includes
+│   │  ├─ footer.php
+│   │  ├─ header.php
+│   ├─ modules
+│   │  ├─ user
+│   │    ├─ add.php
+│   │    ├─ delete.php
+│   │    ├─ edit.php
+│   │    ├─ list.php
+│   ├─ pages
+│   │  ├─ 404.php
+│   │  ├─ dashboard.php
+│   ├─ index.php
+│
 ├── Screenshot/
 │   ├── 01.png
 │   ├── 02.png
@@ -177,7 +198,8 @@ Lab9Web/
 │   ├── 26.png
 │   ├── 27.png
 │   ├── 28.png
-│   └── 29.png
+│   ├── 29.png
+│   └── 30.png
 │
 ├── helpers.php
 ├── index.php
@@ -736,6 +758,7 @@ Aplikasi CRUD berhasil disusun ulang menjadi lebih modular. Proses menambah, men
 
 **Bukti Screenshot:**
 
+![screenshot 30](screenshot/30.png)
 ![screenshot 29](screenshot/29.png)
 
 ### Kesimpulan Latihan Terstruktur

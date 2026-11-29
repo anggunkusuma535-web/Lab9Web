@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PRAKTIKUM 9 – PHP MODULAR
 ### Modularisasi Program, Function, Template, dan Routing
 
@@ -1144,3 +1145,6 @@ Dengan selesainya praktikum ini, mahasiswa diharapkan mampu memahami konsep modu
 ---
 
 **AKHIR LAPORAN PRAKTIKUM 9 – PHP MODULAR**
+=======
+# Lab9Web
+>>>>>>> 1133a528e2b7a7273f3a9fa9a91e97b82743c371

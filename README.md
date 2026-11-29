@@ -823,7 +823,7 @@ Function berhasil dibuat dengan menggunakan parameter dan nilai kembalian sesuai
 
 **Bukti Screenshot:**
 
-![screenshot 08](screenshot/08.png)
+![screenshot 11](screenshot/11.png)
 
 ### 4. Hasil Pengujian Function
 
@@ -1003,7 +1003,7 @@ Data pengguna berhasil diperbarui dan informasi terbaru ditampilkan pada halaman
 
 **Bukti Screenshot:**
 
-![screenshot 21.2](screenshot/21.2.png)
+![screenshot 21.1](screenshot/21.1.png)
 
 ### 19. Menghapus Data User (Delete)
 
@@ -1015,7 +1015,7 @@ Data pengguna yang dipilih berhasil dihapus dari database.
 
 **Bukti Screenshot:**
 
-![screenshot 21.1](screenshot/21.1.png)
+![screenshot 21.2](screenshot/21.2.png)
 
 ---
 
